@@ -1,0 +1,53 @@
+{
+  "India": [
+    "Chandigarh",
+    "Delhi",
+    "Mumbai",
+    "Bangalore",
+    "Hyderabad",
+    "Pune",
+    "Jaipur"
+  ],
+  "USA": [
+    "New York",
+    "San Francisco",
+    "Seattle",
+    "Austin",
+    "Chicago",
+    "Los Angeles"
+  ],
+  "Canada": [
+    "Toronto",
+    "Vancouver",
+    "Calgary",
+    "Montreal"
+  ],
+  "UK": [
+    "London",
+    "Manchester",
+    "Birmingham"
+  ],
+  "Japan": [
+    "Tokyo",
+    "Osaka",
+    "Kyoto"
+  ],
+  "UAE": [
+    "Dubai",
+    "Abu Dhabi"
+  ],
+  "Australia": [
+    "Sydney",
+    "Melbourne",
+    "Brisbane",
+    "Perth"
+  ],
+  "Germany": [
+    "Berlin",
+    "Munich",
+    "Hamburg"
+  ],
+  "Singapore": [
+    "Singapore"
+  ]
+}

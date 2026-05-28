@@ -182,3 +182,34 @@
 .dropdown-link:hover {
   background: #f2f2f2;
 }
+
+.navbar-right {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.clock {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 0rem 0rem;
+  border-radius: 12px;
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.1);
+  backdrop-filter: blur(10px);
+  min-width: 170px;
+}
+
+.clock-time {
+  color: #61dafb;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.clock-date {
+  font-size: 0.75rem;
+  color: #d1d5db;
+}

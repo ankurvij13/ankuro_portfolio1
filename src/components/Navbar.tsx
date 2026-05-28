@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import './Navbar.css';
 import { Link } from 'react-router-dom';
+import Clock from "./Clock";
 
 function Navbar() {
   const [searchValue, setSearchValue] = useState('');
@@ -62,6 +63,12 @@ function Navbar() {
             </li>
 
             <li className="nav-item">
+              <Link to="/blog" className="nav-link">
+                Blog
+              </Link>
+            </li>
+
+            <li className="nav-item">
               <Link to="/contact" className="nav-link">
                 Contact
               </Link>
@@ -71,6 +78,7 @@ function Navbar() {
         </div>
 
         <div className="navbar-right">
+          <Clock />
           <form className="search-form" onSubmit={handleSearch}>
             <input
               type="text"

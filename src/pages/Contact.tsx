@@ -10,7 +10,7 @@ function Contact() {
 
         <p>
           <strong>Email:</strong>
-          ankurvij13@gmail.com
+          ankurvij1302@gmail.com
         </p>
 
         <p>

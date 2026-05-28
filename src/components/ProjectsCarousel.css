@@ -1,5 +1,5 @@
 .carousel-section {
-  padding: 5rem 2rem;
+  padding: 2rem 2rem;
   background: #0f172a;
   color: white;
 }
@@ -7,6 +7,7 @@
 .carousel-section h2 {
   text-align: center;
   margin-bottom: 3rem;
+  margin-top: 0;
   font-size: 2.5rem;
   color: #61dafb;
 }

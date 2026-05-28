@@ -8,13 +8,7 @@ function Team() {
 
       <div className="team-card">
 
-        <img
-          src="/me2.jpg"
-          alt="Ankur"
-          className="team-image"
-        />
-
-        <div>
+        <div className="team-content">
 
           <h3>No team 😅</h3>
 
@@ -23,6 +17,12 @@ function Team() {
           </p>
 
         </div>
+
+        <img
+          src="/me2.jpg"
+          alt="Ankur"
+          className="team-image"
+        />
 
       </div>
 

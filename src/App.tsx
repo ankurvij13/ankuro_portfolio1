@@ -9,7 +9,9 @@ import Team from "./pages/Team";
 import Mission from "./pages/Mission";
 import Careers from "./pages/Careers";
 import Services from './pages/Services';
+import Blog from './pages/Blog';
 import Contact from './pages/Contact';
+import Checkout from './pages/Checkout';
 
 import { Routes, Route } from 'react-router-dom';
 
@@ -28,7 +30,7 @@ function App() {
           <Route path="/" element={<Home />} />
 
           <Route path="/about" element={<About />} />
-          
+
           <Route path="/team" element={<Team />} />
 
           <Route path="/mission" element={<Mission />} />
@@ -37,7 +39,12 @@ function App() {
 
           <Route path="/services" element={<Services />} />
 
+          <Route path="/blog" element={<Blog />} />
+
           <Route path="/contact" element={<Contact />} />
+
+          {/* Checkout Route */}
+          <Route path="/checkout" element={<Checkout />} />
 
         </Routes>
 
