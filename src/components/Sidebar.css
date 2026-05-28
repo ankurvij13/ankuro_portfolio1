@@ -1,0 +1,57 @@
+.sidebar {
+  width: var(--sidebar-width);
+  height: calc(100vh - var(--navbar-height));
+
+  position: fixed;
+  top: var(--navbar-height);
+  left: 0;
+
+  background: rgba(17, 24, 39, 0.6);
+  backdrop-filter: blur(10px);
+
+  color: white;
+  transition: width 0.3s ease;
+  overflow: hidden;
+}
+
+.sidebar:hover {
+  width: var(--sidebar-expanded);
+}
+
+/* menu layout */
+.menu {
+  margin-top: 30px;
+}
+
+/* each item */
+.menu-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+
+  padding: 18px 20px;
+  cursor: pointer;
+
+  white-space: nowrap;
+  transition: background 0.2s;
+}
+
+.menu-item:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+/* first letter circle */
+.menu-item::first-letter {
+  font-weight: bold;
+}
+
+/* label hidden by default */
+.label {
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+/* show label on hover of sidebar */
+.sidebar:hover .label {
+  opacity: 1;
+}
