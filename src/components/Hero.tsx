@@ -1,6 +1,5 @@
 import React from 'react';
 import './Hero.css';
-import bgImage from '../tony-stark-space.jpg';
 
 function Hero() {
   const heroStyle = {

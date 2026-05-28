@@ -15,14 +15,12 @@ function WeatherCard() {
   const [weather, setWeather] = useState<any>(null);
 
   useEffect(() => {
-
     fetch(
       `https://api.weatherapi.com/v1/current.json?key=${API_KEY}&q=${city}`
     )
-      .then((res) => res.json())
-      .then((data) => setWeather(data));
-
-  }, [city]);
+      .then(res => res.json())
+      .then(data => setWeather(data));
+  }, [city, API_KEY]);
 
   const cities =
     locations[country as keyof typeof locations];
